@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111f">
+<title>AI Fog Assist Pro</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header><div class="eyebrow">DRIVER VISIBILITY TOOL</div><h1>AI Fog Assist <span>Pro</span></h1><p>Camera-based visual enhancement</p></header>
+<section class="viewer"><video id="camera" autoplay playsinline muted></video><canvas id="snapshot"></canvas><div id="placeholder">Camera preview will appear here</div></section>
+<div class="controls"><button id="start">Start camera</button><button id="flip">Flip camera</button><button id="capture">Save snapshot</button></div>
+<section class="settings"><label>Brightness <input id="brightness" type="range" min="70" max="160" value="110"></label><label>Contrast <input id="contrast" type="range" min="70" max="200" value="130"></label><label>Saturation <input id="saturation" type="range" min="0" max="180" value="90"></label></section>
+<p class="notice">This tool adjusts the camera preview only. It does not detect hazards or guarantee visibility. Never operate your phone while driving or rely on this app for road safety.</p>
+</main><script src="app.js"></script>
+</body></html>
