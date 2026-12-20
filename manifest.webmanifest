@@ -1,0 +1,1 @@
+{"name":"AI Fog Assist Pro","short_name":"Fog Assist","description":"Camera preview with adjustable visual enhancement controls.","start_url":"./","scope":"./","display":"standalone","orientation":"portrait","background_color":"#07111f","theme_color":"#07111f","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
